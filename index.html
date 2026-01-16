@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniworks Consulting - Business Excellence</title>
+    <link rel="icon" href="assets/info/uniwork/uniworks.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/info/uniwork/uniworks.svg">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Falling Items Animation (Full Page) -->
+    <div class="falling-items-container">
+        <!-- Orange items (top half) -->
+        <div class="falling-item" style="--delay: 0s; --duration: 12s; --left: 10%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-book"></i>
+        </div>
+        <div class="falling-item" style="--delay: 1s; --duration: 14s; --left: 20%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-folder"></i>
+        </div>
+        <div class="falling-item" style="--delay: 0.5s; --duration: 15s; --left: 30%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-file-alt"></i>
+        </div>
+        <div class="falling-item" style="--delay: 1.5s; --duration: 13s; --left: 40%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-pen"></i>
+        </div>
+        <div class="falling-item" style="--delay: 0.8s; --duration: 16s; --left: 50%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-book-open"></i>
+        </div>
+        <!-- Purple/Blue items (mid sections) -->
+        <div class="falling-item" style="--delay: 2s; --duration: 14s; --left: 60%; --color: rgba(99, 102, 241, 0.4);">
+            <i class="fas fa-briefcase"></i>
+        </div>
+        <div class="falling-item" style="--delay: 0.3s; --duration: 13s; --left: 70%; --color: rgba(99, 102, 241, 0.4);">
+            <i class="fas fa-file-pdf"></i>
+        </div>
+        <div class="falling-item" style="--delay: 2.5s; --duration: 15s; --left: 80%; --color: rgba(99, 102, 241, 0.4);">
+            <i class="fas fa-clipboard"></i>
+        </div>
+        <div class="falling-item" style="--delay: 0.6s; --duration: 14s; --left: 90%; --color: rgba(99, 102, 241, 0.4);">
+            <i class="fas fa-book"></i>
+        </div>
+        <!-- Teal/Green items (lower sections) -->
+        <div class="falling-item" style="--delay: 3s; --duration: 13s; --left: 15%; --color: rgba(6, 182, 212, 0.4);">
+            <i class="fas fa-folder-open"></i>
+        </div>
+        <div class="falling-item" style="--delay: 0.9s; --duration: 16s; --left: 35%; --color: rgba(6, 182, 212, 0.4);">
+            <i class="fas fa-scroll"></i>
+        </div>
+        <div class="falling-item" style="--delay: 3.5s; --duration: 12s; --left: 65%; --color: rgba(6, 182, 212, 0.4);">
+            <i class="fas fa-bookmark"></i>
+        </div>
+        <!-- Pink items (additional variety) -->
+        <div class="falling-item" style="--delay: 1.7s; --duration: 15s; --left: 85%; --color: rgba(236, 72, 153, 0.4);">
+            <i class="fas fa-file-word"></i>
+        </div>
+        <div class="falling-item" style="--delay: 4s; --duration: 13s; --left: 25%; --color: rgba(236, 72, 153, 0.4);">
+            <i class="fas fa-book"></i>
+        </div>
+        <div class="falling-item" style="--delay: 2.2s; --duration: 14s; --left: 55%; --color: rgba(236, 72, 153, 0.4);">
+            <i class="fas fa-envelope"></i>
+        </div>
+        <!-- Additional orange items for continuity -->
+        <div class="falling-item" style="--delay: 4.5s; --duration: 16s; --left: 45%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-book"></i>
+        </div>
+        <div class="falling-item" style="--delay: 3.2s; --duration: 12s; --left: 75%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-clipboard"></i>
+        </div>
+        <div class="falling-item" style="--delay: 5s; --duration: 15s; --left: 95%; --color: rgba(255, 140, 0, 0.5);">
+            <i class="fas fa-folder"></i>
+        </div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="logo-loader">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="gradientLoader" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#ff8c00;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#2d2d2d;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="none" stroke="url(#gradientLoader)" stroke-width="3" class="loader-circle"/>
+            </svg>
+        </div>
+        <p class="loader-text-bottom">Uniworks Consulting</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-custom">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/info/uniwork/uniworks.svg" alt="Uniworks Consulting" class="nav-logo-img" />
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Intro -->
+    <section id="hero" class="hero-section">
+        <div class="video-container">
+            <div class="background-logo"></div>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up">
+                <h1 class="hero-title">Welcome to <span class="gradient-text">Uniworks Consulting</span></h1>
+                <p class="hero-subtitle">Transform Your Business with Intelligent Solutions</p>
+                <button class="btn btn-primary" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">Discover More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>About Uniworks</h2>
+                <p>Leading the Future of Business Consulting</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-right">
+                    <div class="about-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>We bring cutting-edge strategies and creative solutions to every challenge your business faces.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up">
+                    <div class="about-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Expertise</h3>
+                    <p>Our team consists of industry veterans with decades of combined experience across sectors.</p>
+                </div>
+                <div class="about-card" data-aos="fade-left">
+                    <div class="about-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Results</h3>
+                    <p>We deliver measurable outcomes that directly impact your bottom line and growth trajectory.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="services-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Executive Courses</h2>
+                <p>Focused, practical programs for leaders and professionals</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Project Management</h3>
+                    <p>Plan, execute, and control projects using proven frameworks to deliver on time and on budget.</p>
+                    <div class="service-link">
+                        <a href="#course-project-management">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Research Methodology</h3>
+                    <p>Design rigorous qualitative and quantitative studies for actionable academic and industry insights.</p>
+                    <div class="service-link">
+                        <a href="#course-research-methodology">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Finance for Non‑Financial Managers</h3>
+                    <p>Understand financial statements, budgeting, and cost control to make sound business decisions.</p>
+                    <div class="service-link">
+                        <a href="#course-finance-non-financial">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Municipal Solid Waste Management</h3>
+                    <p>Best practices and compliance frameworks for sustainable municipal waste systems.</p>
+                    <div class="service-link">
+                        <a href="#course-municipal-solid-waste">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3>Municipal Finance</h3>
+                    <p>Strengthen fiscal governance, revenue management, and financial reporting in municipalities.</p>
+                    <div class="service-link">
+                        <a href="#course-municipal-finance">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-notes-medical"></i>
+                    </div>
+                    <h3>Health Care Waste Management</h3>
+                    <p>Safe handling, segregation, and disposal practices aligned to standards and regulations.</p>
+                    <div class="service-link">
+                        <a href="#course-healthcare-waste">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Details Section -->
+    <section id="course-details" class="services-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Course Details</h2>
+                <p>Outlines, outcomes, and delivery options</p>
+            </div>
+
+            <div class="services-grid">
+                <div id="course-project-management" class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Project Management</h3>
+                    <p>Core concepts of scope, schedule, cost, risk, and stakeholder management with practical tools and templates.</p>
+                    <p class="member-bio">Delivery: On-site / Online · Duration: 2–5 days</p>
+                    <div class="service-link">
+                        <a href="#courses" class="btn btn-light">Back to Courses</a>
+                    </div>
+                </div>
+                <div id="course-research-methodology" class="service-card" data-aos="fade-up" data-aos-delay="150">
+                    <h3>Research Methodology</h3>
+                    <p>Study design, sampling, instrument development, data collection, and analysis for actionable insights.</p>
+                    <p class="member-bio">Delivery: On-site / Online · Duration: 2–3 days</p>
+                    <div class="service-link">
+                        <a href="#courses" class="btn btn-light">Back to Courses</a>
+                    </div>
+                </div>
+                <div id="course-finance-non-financial" class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Finance for Non‑Financial Managers</h3>
+                    <p>Demystifies financial statements, cash flow, costing, and budgeting for confident decision-making.</p>
+                    <p class="member-bio">Delivery: On-site / Online · Duration: 2 days</p>
+                    <div class="service-link">
+                        <a href="#courses" class="btn btn-light">Back to Courses</a>
+                    </div>
+                </div>
+                <div id="course-municipal-solid-waste" class="service-card" data-aos="fade-up" data-aos-delay="250">
+                    <h3>Municipal Solid Waste Management</h3>
+                    <p>Policy, compliance, collection systems, segregation, and sustainable disposal practices.</p>
+                    <p class="member-bio">Delivery: On-site / Online · Duration: 2–4 days</p>
+                    <div class="service-link">
+                        <a href="#courses" class="btn btn-light">Back to Courses</a>
+                    </div>
+                </div>
+                <div id="course-municipal-finance" class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Municipal Finance</h3>
+                    <p>Revenue management, GRAP basics, reporting, internal control, and audit readiness.</p>
+                    <p class="member-bio">Delivery: On-site / Online · Duration: 2–3 days</p>
+                    <div class="service-link">
+                        <a href="#courses" class="btn btn-light">Back to Courses</a>
+                    </div>
+                </div>
+                <div id="course-healthcare-waste" class="service-card" data-aos="fade-up" data-aos-delay="350">
+                    <h3>Health Care Waste Management</h3>
+                    <p>Safe handling, segregation, storage, transport, and treatment aligned to standards.</p>
+                    <p class="member-bio">Delivery: On-site / Online · Duration: 1–2 days</p>
+                    <div class="service-link">
+                        <a href="#courses" class="btn btn-light">Back to Courses</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Leadership Team</h2>
+                <p>Meet the Experts Behind Your Success</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-member" data-aos="fade-up" data-aos-delay="100">
+                    <div class="member-image">
+                        <img src="assets/info/uniwork/prof Mtapuri.jpg" alt="Prof Mtapuri" class="team-photo" loading="lazy" />
+                    </div>
+                    <h3>Prof Mtapuri</h3>
+                    <p class="member-role">Chief Consultant</p>
+                    <p class="member-bio">Strategic leadership and organizational development specialist driving measurable impact.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member" data-aos="fade-up" data-aos-delay="200">
+                    <div class="member-image">
+                        <img src="assets/info/uniwork/Picture2.jpg" alt="Nosipho Maphanga" class="team-photo" loading="lazy" />
+                    </div>
+                    <h3>Nosipho Maphanga</h3>
+                    <p class="member-role">Senior Consultant</p>
+                    <p class="member-bio">Consulting expertise across operations, transformation, and client delivery.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member-image">
+                        <img src="assets/info/uniwork/Picture3.jpg" alt="Rachell van Zy" class="team-photo" loading="lazy" />
+                    </div>
+                    <h3>Rachell van Zy</h3>
+                    <p class="member-role">Business Analyst</p>
+                    <p class="member-bio">Data-driven insights and performance analytics to power decisions.</p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's work together to achieve your goals</p>
+                <button class="btn btn-light" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get Started Today</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Get in Touch</h2>
+                <p>We'd Love to Hear From You</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Address</h3>
+                        <p>Uniworks Consulting<br>South Africa</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+27 (0) XX XXX XXXX</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>info@uniworksconsulting.co.za</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" data-aos="fade-left">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Uniworks Consulting</h3>
+                    <p>Transforming businesses through intelligent consulting solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Uniworks Consulting. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
